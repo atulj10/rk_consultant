@@ -13,13 +13,12 @@
     "next": "Next",
     "close": "Close",
     "placeholderLinkNote": "Placeholder link — URL to be provided",
-    "contactByEmail": "Contact via email",
+    "contactByEmail": "Contact us",
     "callUs": "Call us"
   },
   "navbar": {
     "brand": {
       "name": "R K Consultant",
-      "fullName": "RaghuKrish Radiation Consultant (OPC) Pvt. Ltd.",
       "logo": "https://consultantrk.com/wp-content/uploads/2022/03/RK_LOGO-1-copy-e1646887711720.png",
       "alt": "R K Consultant logo"
     },
@@ -125,7 +124,7 @@
       { "text": "Radiation", "highlight": true },
       { "text": " Protection & Regulatory Compliance Partner" }
     ],
-    "description": "RaghuKrish Radiation Consultant (OPC) Private Limited is an AERB-authorized, NABL-accredited, and ISO/IEC 17025:2017 certified organization. Backed by a trained workforce and specialized testing instruments, we help hospitals, clinics, and diagnostic centers protect workers, patients, and the public from ionizing radiation while complying fully with AERB norms and legislation.",
+    "description": "We are an AERB-authorized, NABL-accredited, and ISO/IEC 17025:2017 certified organization. Backed by a trained workforce and specialized testing instruments, we help hospitals, clinics, and diagnostic centers protect workers, patients, and the public from ionizing radiation while complying fully with AERB norms and legislation.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lachine_Hospital_CT_Scanner.jpg/960px-Lachine_Hospital_CT_Scanner.jpg",
       "alt": "Computed tomography scanner at a diagnostics facility"
@@ -173,7 +172,7 @@
       "name": "R K Consultant",
       "logo": "https://consultantrk.com/wp-content/uploads/2022/03/RK_LOGO-1-copy-e1646887711720.png",
       "alt": "R K Consultant logo",
-      "description": "RaghuKrish Radiation Consultant (OPC) Private Limited is an AERB-approved, NABL-accredited, and ISO/IEC 17025:2017 certified company specializing in diagnostic radiology Quality Assurance, X-ray equipment servicing, regulatory consulting, and radiation safety accessories."
+      "description": "We are an AERB-approved, NABL-accredited, and ISO/IEC 17025:2017 certified company specializing in diagnostic radiology Quality Assurance, X-ray equipment servicing, regulatory consulting, and radiation safety accessories."
     },
     "address": {
       "label": "Address",
@@ -219,7 +218,7 @@
         { "name": "WhatsApp Business", "href": "#", "placeholder": true }
       ]
     },
-    "copyright": "© 2026 RaghuKrish Radiation Consultant (OPC) Private Limited. All Rights Reserved.",
+    "copyright": "© 2026 R K Consultant. All Rights Reserved.",
     "legalLinks": [
       { "label": "Privacy Policy", "href": "https://consultantrk.com/privacy-policy/" },
       { "label": "Terms & Conditions", "href": "#", "placeholder": true },

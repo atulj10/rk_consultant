@@ -39,7 +39,7 @@ function Footer() {
     >
       <div className="container-shell py-12 sm:py-16">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-3">
             <div className="flex items-center gap-3">
               <img
                 src={footer.brand.logo}
@@ -88,7 +88,7 @@ function Footer() {
             <LinkList data={footer.serviceLinks} />
           </div>
 
-          <div className="lg:col-span-3">
+          <div className="lg:col-span-4">
             {/* <h3 className="mb-5 text-sm font-bold uppercase tracking-[0.12em]">{footer.contact.label}</h3> */}
             <ContactCards />
           </div>

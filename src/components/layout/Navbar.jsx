@@ -27,11 +27,8 @@ function Navbar() {
               event.currentTarget.style.visibility = 'hidden'
             }}
           />
-          <span className="flex flex-col leading-tight">
-            <span className="text-lg font-extrabold tracking-tight sm:text-xl">{navbar.brand.name}</span>
-            <span className="hidden text-[10px] font-medium tracking-wide text-[var(--color-muted)] xl:block">
-              {navbar.brand.fullName}
-            </span>
+          <span className="text-lg font-extrabold leading-tight tracking-tight sm:text-xl">
+            {navbar.brand.name}
           </span>
         </a>
 
