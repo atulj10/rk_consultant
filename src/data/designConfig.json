@@ -1,0 +1,55 @@
+{
+  "colors": {
+    "primary": "#ffcc00",
+    "secondary": "#5147F3",
+    "background": "#FFFFFF",
+    "text": "#111111",
+    "mutedText": "#777777",
+    "lightBackground": "#F5F5F5",
+    "border": "#E8E8E8",
+    "cardBackground": "#FFFFFF",
+    "primarySoft": "#FFF7D6",
+    "primaryDark": "#E6B800"
+  },
+  "typography": {
+    "fontFamily": "Inter",
+    "headingFontFamily": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+  },
+  "layout": {
+    "containerMaxWidth": "1280px",
+    "sectionSpacing": "100px",
+    "navbarHeight": "82px",
+    "contentGutter": "24px",
+    "gridGap": "28px"
+  },
+  "radius": {
+    "card": "28px",
+    "button": "999px",
+    "image": "24px",
+    "small": "14px"
+  },
+  "imageAspectRatios": {
+    "hero": "1 / 1",
+    "service": "4 / 3",
+    "product": "1 / 1",
+    "category": "4 / 3",
+    "video": "16 / 9"
+  },
+  "buttons": {
+    "padding": "10px 20px",
+    "fontSize": "15px"
+  },
+  "animation": {
+    "duration": "0.45s",
+    "revealDuration": "0.7s",
+    "ease": "easeOut",
+    "marqueeDuration": "42s"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px"
+  }
+}

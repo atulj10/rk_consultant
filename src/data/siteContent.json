@@ -1,0 +1,229 @@
+{
+  "ui": {
+    "skipToContent": "Skip to content",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "servicesMenu": "Services menu",
+    "primaryNavigation": "Primary navigation",
+    "mobileNavigation": "Mobile navigation",
+    "learnMore": "Learn more",
+    "viewDetails": "View details",
+    "requestQuote": "Request Quote",
+    "previous": "Previous",
+    "next": "Next",
+    "close": "Close",
+    "placeholderLinkNote": "Placeholder link — URL to be provided",
+    "contactByEmail": "Contact via email",
+    "callUs": "Call us"
+  },
+  "navbar": {
+    "brand": {
+      "name": "R K Consultant",
+      "fullName": "RaghuKrish Radiation Consultant (OPC) Pvt. Ltd.",
+      "logo": "https://consultantrk.com/wp-content/uploads/2022/03/RK_LOGO-1-copy-e1646887711720.png",
+      "alt": "R K Consultant logo"
+    },
+    "links": [
+      { "label": "Home", "href": "#home" },
+      { "label": "About Us", "href": "#about" },
+      {
+        "label": "Services",
+        "href": "#services",
+        "children": [
+          { "label": "Quality Assurance in Radiology", "href": "#services" },
+          { "label": "Maintenance & Servicing", "href": "#services" },
+          { "label": "Pre-Owned Equipment & Shifting", "href": "#services" },
+          { "label": "Regulatory Consulting", "href": "#services" }
+        ]
+      },
+      { "label": "Contact Us", "href": "#contact" }
+    ],
+    "cta": { "label": "Book Appointment", "href": "#contact" }
+  },
+  "hero": {
+    "badge": "AERB Approved · NABL Accredited",
+    "headingSegments": [
+      { "text": "AERB Approved & NABL Accredited " },
+      { "text": "Radiation", "highlight": true },
+      { "text": " Quality Assurance" }
+    ],
+    "description": "Ensuring optimum image quality in diagnostic radiology with the minimum possible radiation dose to patients. Complete QA testing, multi-brand X-ray servicing, and AERB-approved radiation protection gear across India.",
+    "primaryButton": { "label": "Book QA Appointment", "href": "#contact" },
+    "feedback": {
+      "value": "17k",
+      "plus": "+",
+      "textPrimary": "people are regularly",
+      "textSecondary": "express their feedback & opinion",
+      "people": [
+        {
+          "id": 1,
+          "image": "https://randomuser.me/api/portraits/men/32.jpg",
+          "alt": "Customer profile 1"
+        },
+        {
+          "id": 2,
+          "image": "https://randomuser.me/api/portraits/men/45.jpg",
+          "alt": "Customer profile 2"
+        },
+        {
+          "id": 3,
+          "image": "https://randomuser.me/api/portraits/men/68.jpg",
+          "alt": "Customer profile 3"
+        }
+      ]
+    },
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Craig_Joint_Theater_Hospital_receives_exclusive_new_CT_scanner_150724-F-QU482-002.jpg/960px-Craig_Joint_Theater_Hospital_receives_exclusive_new_CT_scanner_150724-F-QU482-002.jpg",
+      "alt": "Modern diagnostic CT scanner in a hospital imaging suite"
+    }
+  },
+  "serviceHighlights": {
+    "label": "WHAT WE DO",
+    "headingSegments": [
+      { "text": "Comprehensive " },
+      { "text": "Radiology", "highlight": true },
+      { "text": " Compliance & Technical Services" }
+    ],
+    "defaultActiveIndex": 3,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/CA_Dean_Hospital_CT_Scanner%2C_X-Ray%2C_and_Snowplow_with_USDA_Help_%2820240912-USDA-RD-ME-SDS-CADeanHospital-0007%29.jpg/960px-CA_Dean_Hospital_CT_Scanner%2C_X-Ray%2C_and_Snowplow_with_USDA_Help_%2820240912-USDA-RD-ME-SDS-CADeanHospital-0007%29.jpg",
+        "alt": "CT scanning equipment installed in a hospital radiology department"
+      },
+      {
+        "src": "https://live.staticflickr.com/4560/38459095751_b8099224bc_b.jpg",
+        "alt": "Diagnostic X-ray machines in a clinical radiology room"
+      }
+    ],
+    "cards": [
+      {
+        "icon": "ShieldCheck",
+        "title": "Quality Assurance (QA) Testing",
+        "description": "AERB-authorized and ISO/IEC 17025:2017 accredited QA testing and reporting for CT-Scan, Cath-Lab, X-Ray, C-Arm, OPG, CBCT, Dental, and BMD machines."
+      },
+      {
+        "icon": "Wrench",
+        "title": "Multi-Brand Maintenance & Servicing",
+        "description": "Expert repair, preventive maintenance, and breakdown servicing for X-Ray, CT-Scan, Mammography, and Ultrasound systems."
+      },
+      {
+        "icon": "Truck",
+        "title": "Equipment Supply & Shifting",
+        "description": "End-to-end procurement, commissioning, and de-commissioning of pre-owned medical diagnostic X-ray equipment."
+      },
+      {
+        "icon": "CheckCircle2",
+        "title": "Regulatory Consulting",
+        "description": "Guidance on AERB norms and legislation to help diagnostic radiology facilities meet regulatory compliance requirements."
+      }
+    ]
+  },
+  "about": {
+    "label": "WHO WE ARE",
+    "headingSegments": [
+      { "text": "Trusted " },
+      { "text": "Radiation", "highlight": true },
+      { "text": " Protection & Regulatory Compliance Partner" }
+    ],
+    "description": "RaghuKrish Radiation Consultant (OPC) Private Limited is an AERB-authorized, NABL-accredited, and ISO/IEC 17025:2017 certified organization. Backed by a trained workforce and specialized testing instruments, we help hospitals, clinics, and diagnostic centers protect workers, patients, and the public from ionizing radiation while complying fully with AERB norms and legislation.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lachine_Hospital_CT_Scanner.jpg/960px-Lachine_Hospital_CT_Scanner.jpg",
+      "alt": "Computed tomography scanner at a diagnostics facility"
+    }
+  },
+  "howItWorks": {
+    "label": "OUR EXPERTISE",
+    "headingSegments": [
+      { "text": "How Our Quality Assurance & " },
+      { "text": "Shielding", "highlight": true },
+      { "text": " Solutions Protect Your Facility" }
+    ],
+    "description": "Ionizing radiation requires strict dose control and verified shielding. Our calibrated QA testing ensures your X-ray machines emit accurate, safe radiation levels for crystal-clear diagnostics, while our AERB-compliant Pb-lined accessories absorb scatter radiation to keep doctors, technicians, and patients fully protected during every scan.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lachine_Hospital_CT_Scanner.jpg/960px-Lachine_Hospital_CT_Scanner.jpg",
+    "imageAlt": "Radiology professional performing quality assurance calibration on diagnostic imaging equipment",
+    "duration": "01:45 mins",
+    "playLabel": "Play explainer video",
+    "modal": {
+      "title": "Explainer video",
+      "message": "Video placeholder — the QA calibration and 0.5 mm Pb shielding explainer will be embedded here once the media URL is available.",
+      "closeLabel": "Close video"
+    }
+  },
+  "equipmentMarquee": {
+    "label": "EQUIPMENT WE WORK WITH",
+    "headingSegments": [
+      { "text": "Diagnostic Systems We Test & " },
+      { "text": "Service", "highlight": true }
+    ],
+    "pauseOnHover": true,
+    "items": [
+      { "name": "Computed Tomography (CT-Scan)", "icon": "ScanLine" },
+      { "name": "Interventional Radiology (Cath-Lab)", "icon": "HeartPulse" },
+      { "name": "X-Ray (Fixed / Mobile / Portable)", "icon": "Radiation" },
+      { "name": "C-Arm & O-Arm Systems", "icon": "CircleDashed" },
+      { "name": "OPG (Orthopantomogram)", "icon": "Smile" },
+      { "name": "CBCT (Cone Beam CT)", "icon": "Box" },
+      { "name": "Dental Intra-Oral & Hand-Held X-Ray", "icon": "ScanFace" },
+      { "name": "Bone Mineral Densitometer (BMD)", "icon": "Bone" },
+      { "name": "Mammography & Ultrasound", "icon": "Activity" }
+    ]
+  },
+  "footer": {
+    "brand": {
+      "name": "R K Consultant",
+      "logo": "https://consultantrk.com/wp-content/uploads/2022/03/RK_LOGO-1-copy-e1646887711720.png",
+      "alt": "R K Consultant logo",
+      "description": "RaghuKrish Radiation Consultant (OPC) Private Limited is an AERB-approved, NABL-accredited, and ISO/IEC 17025:2017 certified company specializing in diagnostic radiology Quality Assurance, X-ray equipment servicing, regulatory consulting, and radiation safety accessories."
+    },
+    "address": {
+      "label": "Address",
+      "text": "246/1, R. N. Tagore Road, Kolkata – 700077, West Bengal, India"
+    },
+    "companyLinks": {
+      "label": "Company",
+      "links": [
+        { "label": "About Us", "href": "#about" },
+        { "label": "Meet Our Team", "href": "#", "placeholder": true },
+        { "label": "Customer Insight & Testimonials", "href": "#", "placeholder": true },
+        { "label": "Free Consultation", "href": "#contact" },
+        { "label": "Contact Us", "href": "#contact" }
+      ]
+    },
+    "serviceLinks": {
+      "label": "Technology / Services",
+      "links": [
+        { "label": "Quality Assurance (QA) Testing", "href": "#services" },
+        { "label": "Service & Maintenance", "href": "#services" },
+        { "label": "X-Ray Regulatory Consulting", "href": "#services" },
+        { "label": "Training & Development", "href": "#", "placeholder": true }
+      ]
+    },
+    "contact": {
+      "label": "Contact",
+      "emailMessageLines": [
+        "Have question on products",
+        "Reach out to support our team?"
+      ],
+      "phoneMessage": "Give us a call anytime for appointments, consulting, or accounts help?",
+      "email": { "label": "Email", "value": "business@consultantrk.com", "href": "mailto:business@consultantrk.com" },
+      "phones": [
+        { "label": "Appointments & General", "numbers": ["+91 84478 42802"] }
+      ]
+    },
+    "social": {
+      "label": "Follow Us",
+      "links": [
+        { "name": "LinkedIn", "href": "#", "placeholder": true },
+        { "name": "Facebook", "href": "#", "placeholder": true },
+        { "name": "Instagram", "href": "#", "placeholder": true },
+        { "name": "WhatsApp Business", "href": "#", "placeholder": true }
+      ]
+    },
+    "copyright": "© 2026 RaghuKrish Radiation Consultant (OPC) Private Limited. All Rights Reserved.",
+    "legalLinks": [
+      { "label": "Privacy Policy", "href": "https://consultantrk.com/privacy-policy/" },
+      { "label": "Terms & Conditions", "href": "#", "placeholder": true },
+      { "label": "Refund & Return Policy", "href": "#", "placeholder": true }
+    ]
+  }
+}
