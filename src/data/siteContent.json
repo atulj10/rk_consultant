@@ -197,7 +197,29 @@
         "image": {
           "src": "https://consultantrk.com/wp-content/uploads/2022/01/Lead-apron-2.jpg",
           "alt": "X-ray lead apron used for radiation protection"
-        }
+        },
+        "images": [
+          {
+            "src": "https://consultantrk.com/wp-content/uploads/2022/01/Lead-apron-2.jpg",
+            "alt": "X-ray lead apron used for radiation protection"
+          },
+          {
+            "src": "https://i0.wp.com/consultantrk.com/wp-content/uploads/2022/01/Overlap-Jacket-back-750x750-1.jpg?fit=750%2C750&ssl=1",
+            "alt": "Back view of overlapping lead apron jacket"
+          },
+          {
+            "src": "https://i0.wp.com/consultantrk.com/wp-content/uploads/2022/12/output-onlinepngtools-18.png?fit=853%2C1280&ssl=1",
+            "alt": "Additional view of X-ray lead apron"
+          },
+          {
+            "src": "https://i0.wp.com/consultantrk.com/wp-content/uploads/2022/01/Lead-apron-in-self.jpg?w=249&ssl=1",
+            "alt": "Lead apron shown worn by a user"
+          },
+          {
+            "src": "https://i0.wp.com/consultantrk.com/wp-content/uploads/2022/01/Lead-apron-made-by.jpg?fit=768%2C797&ssl=1",
+            "alt": "Lead apron manufacturing detail"
+          }
+        ]
       },
       {
         "name": "Lead Barriers",
