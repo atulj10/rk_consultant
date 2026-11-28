@@ -18,9 +18,9 @@
   },
   "navbar": {
     "brand": {
-      "name": "R K Consultant",
+      "name": "R K Enterprise",
       "logo": "https://consultantrk.com/wp-content/uploads/2022/03/RK_LOGO-1-copy-e1646887711720.png",
-      "alt": "R K Consultant logo"
+      "alt": "R K Enterprise logo"
     },
     "links": [
       { "label": "Home", "href": "#home" },
@@ -29,25 +29,27 @@
         "label": "Services",
         "href": "#services",
         "children": [
-          { "label": "Quality Assurance in Radiology", "href": "#services" },
-          { "label": "Maintenance & Servicing", "href": "#services" },
-          { "label": "Pre-Owned Equipment & Shifting", "href": "#services" },
-          { "label": "Regulatory Consulting", "href": "#services" }
+          { "label": "eLORA Registration", "href": "#services" },
+          { "label": "QA Testing", "href": "#services" },
+          { "label": "Operating License", "href": "#services" },
+          { "label": "TLD Badges", "href": "#services" },
+          { "label": "Equipment Shifting", "href": "#services" },
+          { "label": "Protection Accessories", "href": "#services" }
         ]
       },
       { "label": "Contact Us", "href": "#contact" }
     ],
-    "cta": { "label": "Book Appointment", "href": "#contact" }
+    "cta": { "label": "Talk to Us", "href": "#contact" }
   },
   "hero": {
-    "badge": "AERB Approved · NABL Accredited",
+    "badge": "Facilitator for AERB-Approved & NABL-Accredited Services",
     "headingSegments": [
-      { "text": "AERB Approved & NABL Accredited " },
-      { "text": "Radiation", "highlight": true },
-      { "text": " Quality Assurance" }
+      { "text": "Your " },
+      { "text": "Facilitator", "highlight": true },
+      { "text": " for Radiation QA & Compliance" }
     ],
-    "description": "Ensuring optimum image quality in diagnostic radiology with the minimum possible radiation dose to patients. Complete QA testing, multi-brand X-ray servicing, and AERB-approved radiation protection gear across India.",
-    "primaryButton": { "label": "Book QA Appointment", "href": "#contact" },
+    "description": "R K Enterprise is your single point of contact for radiation safety services. We understand your requirements, coordinate the right service with R K Consultant — an AERB-approved, NABL-accredited agency — and support you from first enquiry to delivery across India.",
+    "primaryButton": { "label": "Talk to Our Team", "href": "#contact" },
     "feedback": {
       "value": "17k",
       "plus": "+",
@@ -77,13 +79,13 @@
     }
   },
   "serviceHighlights": {
-    "label": "WHAT WE DO",
+    "label": "SERVICES WE FACILITATE",
     "headingSegments": [
-      { "text": "Comprehensive " },
-      { "text": "Radiology", "highlight": true },
-      { "text": " Compliance & Technical Services" }
+      { "text": "Radiation Safety & Compliance, " },
+      { "text": "Facilitated", "highlight": true },
+      { "text": " End to End" }
     ],
-    "defaultActiveIndex": 3,
+    "defaultActiveIndex": 0,
     "images": [
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/CA_Dean_Hospital_CT_Scanner%2C_X-Ray%2C_and_Snowplow_with_USDA_Help_%2820240912-USDA-RD-ME-SDS-CADeanHospital-0007%29.jpg/960px-CA_Dean_Hospital_CT_Scanner%2C_X-Ray%2C_and_Snowplow_with_USDA_Help_%2820240912-USDA-RD-ME-SDS-CADeanHospital-0007%29.jpg",
@@ -96,63 +98,72 @@
     ],
     "cards": [
       {
+        "icon": "Globe2",
+        "title": "eLORA Registration",
+        "description": "We help you register on AERB's eLORA portal, from account setup and application preparation to document submission and follow-up until your facility is registered."
+      },
+      {
         "icon": "ShieldCheck",
         "title": "Quality Assurance (QA) Testing",
-        "description": "AERB-authorized and ISO/IEC 17025:2017 accredited QA testing and reporting for CT-Scan, Cath-Lab, X-Ray, C-Arm, OPG, CBCT, Dental, and BMD machines."
-      },
-      {
-        "icon": "Wrench",
-        "title": "Multi-Brand Maintenance & Servicing",
-        "description": "Expert repair, preventive maintenance, and breakdown servicing for X-Ray, CT-Scan, Mammography, and Ultrasound systems."
-      },
-      {
-        "icon": "Truck",
-        "title": "Equipment Supply & Shifting",
-        "description": "End-to-end procurement, commissioning, and de-commissioning of pre-owned medical diagnostic X-ray equipment."
+        "description": "We coordinate AERB-authorized, ISO/IEC 17025:2017-accredited QA testing and reporting through R K Consultant for CT-Scan, Cath-Lab, X-Ray, C-Arm, OPG, CBCT, Dental and BMD machines — checking image quality and patient dose."
       },
       {
         "icon": "CheckCircle2",
-        "title": "Regulatory Consulting",
-        "description": "Guidance on AERB norms and legislation to help diagnostic radiology facilities meet regulatory compliance requirements."
+        "title": "Operating License for Radiation",
+        "description": "We prepare and follow up on AERB operating license applications and renewals for radiation-generating equipment, including compliance documentation and safety requirements through to approval."
+      },
+      {
+        "icon": "Radiation",
+        "title": "TLD Badges for Radiation Workers",
+        "description": "We arrange thermoluminescent dosimeter (TLD) badges that monitor cumulative radiation exposure for doctors, technicians and other radiation workers, with reading and reporting support."
+      },
+      {
+        "icon": "Truck",
+        "title": "Equipment Shifting",
+        "description": "We plan safe decommissioning, packing, transport, reinstallation and recommissioning of diagnostic X-ray and imaging equipment, minimising downtime at your facility."
+      },
+      {
+        "icon": "Box",
+        "title": "Radiation Protection Accessories",
+        "description": "We supply AERB-compliant protective accessories such as lead-lined aprons, thyroid guards, gloves and barriers that reduce scatter radiation for staff and patients during every scan."
       }
     ]
   },
   "about": {
-    "label": "WHO WE ARE",
+    "label": "OUR ROLE",
     "headingSegments": [
-      { "text": "Trusted " },
-      { "text": "Radiation", "highlight": true },
-      { "text": " Protection & Regulatory Compliance Partner" }
+      { "text": "Your Radiation Safety & Compliance " },
+      { "text": "Facilitator", "highlight": true }
     ],
-    "description": "We are an AERB-authorized, NABL-accredited, and ISO/IEC 17025:2017 certified organization. Backed by a trained workforce and specialized testing instruments, we help hospitals, clinics, and diagnostic centers protect workers, patients, and the public from ionizing radiation while complying fully with AERB norms and legislation.",
+    "description": "R K Enterprise is the client-facing facilitator for R K Consultant, the AERB-approved and NABL-accredited agency delivering the testing and compliance work. We listen to your requirements, explain the right options, coordinate the service and stay with you until it is delivered — helping hospitals, clinics and diagnostic centres meet AERB norms with less running around.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lachine_Hospital_CT_Scanner.jpg/960px-Lachine_Hospital_CT_Scanner.jpg",
       "alt": "Computed tomography scanner at a diagnostics facility"
     }
   },
   "howItWorks": {
-    "label": "OUR EXPERTISE",
+    "label": "HOW WE WORK",
     "headingSegments": [
-      { "text": "How Our Quality Assurance & " },
-      { "text": "Shielding", "highlight": true },
-      { "text": " Solutions Protect Your Facility" }
+      { "text": "How We Facilitate " },
+      { "text": "Radiation", "highlight": true },
+      { "text": " Safety for Your Facility" }
     ],
-    "description": "Ionizing radiation requires strict dose control and verified shielding. Our calibrated QA testing ensures your X-ray machines emit accurate, safe radiation levels for crystal-clear diagnostics, while our AERB-compliant Pb-lined accessories absorb scatter radiation to keep doctors, technicians, and patients fully protected during every scan.",
+    "description": "Ionizing radiation calls for strict dose control and verified shielding. We coordinate calibrated QA testing and AERB-compliant Pb-lined accessories through R K Consultant, so your X-ray machines deliver accurate, safe images while doctors, technicians and patients stay protected during every scan.",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lachine_Hospital_CT_Scanner.jpg/960px-Lachine_Hospital_CT_Scanner.jpg",
     "imageAlt": "Radiology professional performing quality assurance calibration on diagnostic imaging equipment",
     "duration": "01:45 mins",
     "playLabel": "Play explainer video",
     "modal": {
       "title": "Explainer video",
-      "message": "Video placeholder — the QA calibration and 0.5 mm Pb shielding explainer will be embedded here once the media URL is available.",
+      "message": "Explainer video coming soon — see how our QA coordination and 0.5 mm Pb shielding services help protect your facility.",
       "closeLabel": "Close video"
     }
   },
   "equipmentMarquee": {
-    "label": "EQUIPMENT WE WORK WITH",
+    "label": "EQUIPMENT WE SUPPORT",
     "headingSegments": [
-      { "text": "Diagnostic Systems We Test & " },
-      { "text": "Service", "highlight": true }
+      { "text": "Diagnostic Systems We " },
+      { "text": "Support", "highlight": true }
     ],
     "pauseOnHover": true,
     "items": [
@@ -169,10 +180,10 @@
   },
   "footer": {
     "brand": {
-      "name": "R K Consultant",
+      "name": "R K Enterprise",
       "logo": "https://consultantrk.com/wp-content/uploads/2022/03/RK_LOGO-1-copy-e1646887711720.png",
-      "alt": "R K Consultant logo",
-      "description": "We are an AERB-approved, NABL-accredited, and ISO/IEC 17025:2017 certified company specializing in diagnostic radiology Quality Assurance, X-ray equipment servicing, regulatory consulting, and radiation safety accessories."
+      "alt": "R K Enterprise logo",
+      "description": "R K Enterprise is the client-facing facilitator for R K Consultant, an AERB-approved, NABL-accredited and ISO/IEC 17025:2017 certified agency. We help hospitals, clinics and diagnostic centres access QA testing, equipment servicing, regulatory licensing, TLD badges and radiation protection accessories."
     },
     "address": {
       "label": "Address",
@@ -182,6 +193,7 @@
       "label": "Company",
       "links": [
         { "label": "About Us", "href": "#about" },
+        { "label": "R K Consultant", "href": "https://consultantrk.com/?v=13b5bfe96f3e" },
         { "label": "Meet Our Team", "href": "#", "placeholder": true },
         { "label": "Customer Insight & Testimonials", "href": "#", "placeholder": true },
         { "label": "Free Consultation", "href": "#contact" },
@@ -191,22 +203,23 @@
     "serviceLinks": {
       "label": "Technology / Services",
       "links": [
-        { "label": "Quality Assurance (QA) Testing", "href": "#services" },
-        { "label": "Service & Maintenance", "href": "#services" },
-        { "label": "X-Ray Regulatory Consulting", "href": "#services" },
-        { "label": "Training & Development", "href": "#", "placeholder": true }
+        { "label": "eLORA Registration", "href": "#services" },
+        { "label": "QA Testing", "href": "#services" },
+        { "label": "Operating License", "href": "#services" },
+        { "label": "TLD Badges", "href": "#services" },
+        { "label": "Equipment Shifting", "href": "#services" },
+        { "label": "Protection Accessories", "href": "#services" }
       ]
     },
     "contact": {
       "label": "Contact",
       "emailMessageLines": [
-        "Have question on products",
-        "Reach out to support our team?"
+        "Reach out — we'll connect you to the right service."
       ],
-      "phoneMessage": "Give us a call anytime for appointments, consulting, or accounts help?",
+      "phoneMessage": "Call us anytime to discuss.",
       "email": { "label": "Email", "value": "business@consultantrk.com", "href": "mailto:business@consultantrk.com" },
       "phones": [
-        { "label": "Appointments & General", "numbers": ["+91 84478 42802"] }
+        {  "numbers": ["+91 84478 42802"] }
       ]
     },
     "social": {
@@ -218,7 +231,7 @@
         { "name": "WhatsApp Business", "href": "#", "placeholder": true }
       ]
     },
-    "copyright": "© 2026 R K Consultant. All Rights Reserved.",
+    "copyright": "© 2026 R K Enterprise. All Rights Reserved.",
     "legalLinks": [
       { "label": "Privacy Policy", "href": "https://consultantrk.com/privacy-policy/" },
       { "label": "Terms & Conditions", "href": "#", "placeholder": true },
