@@ -24,7 +24,6 @@
     },
     "links": [
       { "label": "Home", "href": "#home" },
-      { "label": "About Us", "href": "#about" },
       {
         "label": "Services",
         "href": "#services",
@@ -37,6 +36,8 @@
           { "label": "Protection Accessories", "href": "#services" }
         ]
       },
+      { "label": "About Us", "href": "#about" },
+      { "label": "Shop with Us", "href": "#shop" },
       { "label": "Contact Us", "href": "#contact" }
     ],
     "cta": { "label": "Talk to Us", "href": "#contact" }
@@ -176,6 +177,58 @@
       { "name": "Dental Intra-Oral & Hand-Held X-Ray", "icon": "ScanFace" },
       { "name": "Bone Mineral Densitometer (BMD)", "icon": "Bone" },
       { "name": "Mammography & Ultrasound", "icon": "Activity" }
+    ]
+  },
+  "shopWithUs": {
+    "label": "SHOP WITH US",
+    "headingSegments": [
+      { "text": "Radiation Protection " },
+      { "text": "Accessories", "highlight": true }
+    ],
+    "description": "AERB-compliant protective equipment for radiology facilities — aprons, barriers, eyewear and gloves, supplied at transparent prices.",
+    "note": "All listed prices include GST. MRP is shown for reference.",
+    "ctaLabel": "Enquire about this product",
+    "items": [
+      {
+        "name": "X-Ray Lead Apron (0.5 mm Pb)",
+        "specifications": "AERB/BARC approved frontal/body protection (also supplied in 0.35 mm Pb)",
+        "price": "₹3,799",
+        "mrp": "₹8,050",
+        "image": {
+          "src": "https://consultantrk.com/wp-content/uploads/2022/01/Lead-apron-2.jpg",
+          "alt": "X-ray lead apron used for radiation protection"
+        }
+      },
+      {
+        "name": "Lead Barriers",
+        "specifications": "Mobile protective shield barrier for X-ray rooms",
+        "price": "₹39,999",
+        "mrp": "₹45,000",
+        "image": {
+          "src": "https://i0.wp.com/consultantrk.com/wp-content/uploads/2022/01/leadsheild.jpg?w=210&ssl=1",
+          "alt": "Mobile lead radiation shield barrier"
+        }
+      },
+      {
+        "name": "Lead Gloves",
+        "specifications": "Protective gloves for interventional & fluoroscopy procedures",
+        "price": "₹1,999",
+        "mrp": "₹3,050",
+        "image": {
+          "src": "https://consultantrk.com/wp-content/uploads/2022/01/lead-gloves-500x500-300x269-1.jpg",
+          "alt": "Radiation protective lead gloves"
+        }
+      },
+      {
+        "name": "Lead Goggles",
+        "specifications": "Radiation-attenuating protective eyewear",
+        "price": "₹4,999",
+        "mrp": "₹6,050",
+        "image": {
+          "src": "https://i0.wp.com/consultantrk.com/wp-content/uploads/2022/01/lead-goggals-500x500-2.jpg?resize=300%2C300&ssl=1",
+          "alt": "Radiation protective lead goggles"
+        }
+      }
     ]
   },
   "footer": {

@@ -7,6 +7,7 @@ import ServiceHighlights from './components/sections/ServiceHighlights'
 import AboutSection from './components/sections/AboutSection'
 import HowItWorks from './components/sections/HowItWorks'
 import EquipmentMarquee from './components/sections/EquipmentMarquee'
+import ShopWithUs from './components/sections/ShopWithUs'
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
         <AboutSection />
         <HowItWorks />
         <EquipmentMarquee />
+        <ShopWithUs />
       </main>
       <Footer />
     </>
