@@ -21,7 +21,10 @@ function FeedbackStats({ feedback }) {
               <img
                 src={person.image}
                 alt={person.alt}
+                width="64"
+                height="64"
                 loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover"
               />
             </div>

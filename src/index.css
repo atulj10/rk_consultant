@@ -72,6 +72,10 @@ button {
   border-radius: 999px;
 }
 
+.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
 .highlight-text {
   display: inline-block;
   color: var(--color-background);

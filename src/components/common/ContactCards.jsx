@@ -36,8 +36,8 @@ function ContactCards() {
       <div className="mt-3 w-full rounded-[var(--radius-image)] bg-[var(--color-background)] px-5 py-8 sm:px-7">
         <p className="text-sm leading-5 text-[var(--color-text)]">{contact.phoneMessage}</p>
         <div className="mt-4 space-y-3">
-          {contact.phones.map((group) => (
-            <div key={group.label}>
+          {contact.phones.map((group, groupIndex) => (
+            <div key={`${groupIndex}-${group.numbers.join('-')}`}>
               <p className="text-[10px] font-semibold uppercase tracking-wider text-[var(--color-muted)]">
                 {group.label}
               </p>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rkenterprise1.vercel.app/sitemap.xml

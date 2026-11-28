@@ -27,7 +27,10 @@ function ServiceHighlights() {
               <img
                 src={serviceHighlights.images[0].src}
                 alt={serviceHighlights.images[0].alt}
+                width="960"
+                height="720"
                 loading="lazy"
+                decoding="async"
                 className="image-cover"
               />
             </motion.div>
@@ -42,7 +45,10 @@ function ServiceHighlights() {
               <img
                 src={serviceHighlights.images[1].src}
                 alt={serviceHighlights.images[1].alt}
+                width="600"
+                height="600"
                 loading="lazy"
+                decoding="async"
                 className="image-cover"
               />
             </motion.div>

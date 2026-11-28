@@ -8,6 +8,7 @@ import AboutSection from './components/sections/AboutSection'
 import HowItWorks from './components/sections/HowItWorks'
 import EquipmentMarquee from './components/sections/EquipmentMarquee'
 import ShopWithUs from './components/sections/ShopWithUs'
+import SeoContentSection from './components/sections/SeoContentSection'
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
         <HowItWorks />
         <EquipmentMarquee />
         <ShopWithUs />
+        <SeoContentSection />
       </main>
       <Footer />
     </>

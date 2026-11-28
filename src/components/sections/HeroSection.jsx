@@ -52,7 +52,15 @@ function HeroSection() {
           className="relative overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-light-background)]"
           style={{ aspectRatio: 'var(--ratio-hero)' }}
         >
-          <img src={hero.image.src} alt={hero.image.alt} className="image-cover" fetchPriority="high" />
+          <img
+            src={hero.image.src}
+            alt={hero.image.alt}
+            width="960"
+            height="960"
+            decoding="async"
+            className="image-cover"
+            fetchPriority="high"
+          />
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
         </motion.div>
       </div>

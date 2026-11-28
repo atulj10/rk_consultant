@@ -40,7 +40,15 @@ function AboutSection() {
           className="relative overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-background)]"
           style={{ aspectRatio: 'var(--ratio-service)' }}
         >
-          <img src={about.image.src} alt={about.image.alt} loading="lazy" className="image-cover" />
+          <img
+            src={about.image.src}
+            alt={about.image.alt}
+            width="960"
+            height="720"
+            loading="lazy"
+            decoding="async"
+            className="image-cover"
+          />
         </motion.div>
       </div>
     </section>

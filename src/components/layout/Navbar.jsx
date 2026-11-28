@@ -87,6 +87,8 @@ function Navbar() {
           <img
             src={navbar.brand.logo}
             alt={navbar.brand.alt}
+            width="44"
+            height="44"
             className="h-11 w-11 rounded-xl object-contain"
             onError={(event) => {
               event.currentTarget.style.visibility = "hidden";

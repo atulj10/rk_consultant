@@ -31,7 +31,10 @@ function HowItWorks() {
           <img
             src={howItWorks.image}
             alt={howItWorks.imageAlt}
+            width="1280"
+            height="720"
             loading="lazy"
+            decoding="async"
             className="image-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />

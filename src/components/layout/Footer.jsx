@@ -22,6 +22,10 @@ function Footer() {
               <img
                 src={brand.logo}
                 alt={brand.alt}
+                width="44"
+                height="44"
+                loading="lazy"
+                decoding="async"
                 className="h-11 w-11 rounded-xl bg-white object-contain"
               />
               <span className="text-xl font-extrabold">{brand.name}</span>

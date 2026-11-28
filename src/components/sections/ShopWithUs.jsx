@@ -101,7 +101,10 @@ function ProductPreview({ item, ctaLabel, onClose }) {
                 key={`${image.src}-${index}`}
                 src={image.src}
                 alt={image.alt || item.name}
+                width="750"
+                height="750"
                 loading="lazy"
+                decoding="async"
               />
             ))}
           </div>
@@ -205,7 +208,10 @@ function ShopWithUs() {
                     className="shop-card-image"
                     src={item.image.src}
                     alt={item.image.alt}
+                    width="600"
+                    height="600"
                     loading="lazy"
+                    decoding="async"
                   />
                   <div className="shop-card-overlay">
                     <h2 className="shop-card-title">{item.name}</h2>
